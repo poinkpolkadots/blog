@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ed990cd7-4711-4ed5-b73f-e3c1f0d69256" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/content/thoughts/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/thoughts/_index.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/writings/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/writings/_index.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="GOROOT" url="file:///usr/local/go" />
+  <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;poinkpolkadots&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/poinkpolkadots/blog.git&quot;,
+    &quot;accountId&quot;: &quot;33a93e10-b118-499e-9638-eb4dd4def55c&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="2.4430459786822514" />
+      <entry key="MS500" value="4.276739037321903" />
+      <entry key="S2" value="9.65247761604565" />
+      <entry key="S5" value="22.64949287823448" />
+      <entry key="S10" value="34.38004862084284" />
+      <entry key="S30" value="47.36981205876788" />
+      <entry key="S60" value="55.25528573032665" />
+      <entry key="M2" value="74.21436102790852" />
+      <entry key="M5" value="111.26438029616966" />
+      <entry key="M10" value="134.15146740544068" />
+      <entry key="M15" value="143.61917322251935" />
+      <entry key="M30" value="154.19158295457035" />
+      <entry key="H1" value="159.9364754506621" />
+      <entry key="H2" value="163.05828742990852" />
+      <entry key="H4" value="165.64546989854128" />
+      <entry key="D1" value="183.81659574586104" />
+      <entry key="W1" value="196.99327207563084" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.393753674278418" />
+      <entry key="MS500" value="4.245226810896673" />
+      <entry key="S2" value="9.570545475691874" />
+      <entry key="S5" value="22.58249951874171" />
+      <entry key="S10" value="34.3359726877155" />
+      <entry key="S30" value="47.35183607805261" />
+      <entry key="S60" value="55.24519804656468" />
+      <entry key="M2" value="74.20788336497145" />
+      <entry key="M5" value="111.26068324367903" />
+      <entry key="M10" value="134.1492819648838" />
+      <entry key="M15" value="143.61762386874338" />
+      <entry key="M30" value="154.19075684589552" />
+      <entry key="H1" value="159.93604845657077" />
+      <entry key="H2" value="163.05807017879346" />
+      <entry key="H4" value="165.64535966919485" />
+      <entry key="D1" value="183.81657499673733" />
+      <entry key="W1" value="196.99326885360716" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FhIDIKr2xhwZ84W7SRW3Q1bZ3A" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.GoLinterPluginOnboardingV2&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.GoLinterPluginStorageMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.analysis.ui.options.defaults&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.formatter.settings.were.checked&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.go.modules.go.list.on.any.changes.was.set&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;2&quot;,
+    &quot;go.sdk.automatically.set&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/ira/blog&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/content/writings" />
+      <recent name="$PROJECT_DIR$/content/thoughts" />
+      <recent name="$PROJECT_DIR$/static" />
+      <recent name="$PROJECT_DIR$/static/img" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ed990cd7-4711-4ed5-b73f-e3c1f0d69256" name="Changes" comment="" />
+      <created>1782520752444</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782520752444</updated>
+      <workItem from="1782534234235" duration="256000" />
+      <workItem from="1782605085774" duration="24131000" />
+      <workItem from="1783052655813" duration="452000" />
+      <workItem from="1783053120388" duration="5163000" />
+      <workItem from="1783440362410" duration="3388000" />
+      <workItem from="1783604367822" duration="691000" />
+      <workItem from="1783725886917" duration="6539000" />
+      <workItem from="1784148694753" duration="4611000" />
+      <workItem from="1784227799842" duration="640000" />
+      <workItem from="1784483258731" duration="2856000" />
+      <workItem from="1784568496219" duration="2424000" />
+      <workItem from="1784982649402" duration="3748000" />
+      <workItem from="1787251213284" duration="8471000" />
+      <workItem from="1788660200189" duration="8000" />
+      <workItem from="1789353712081" duration="8269000" />
+      <workItem from="1790475788400" duration="86000" />
+      <workItem from="1790475893863" duration="5642000" />
+      <workItem from="1791393588089" duration="45000" />
+      <workItem from="1791393906734" duration="10410000" />
+      <workItem from="1794099534098" duration="746000" />
+      <workItem from="1794102569846" duration="85000" />
+      <workItem from="1794102691337" duration="30000" />
+      <workItem from="1794102732142" duration="11000" />
+      <workItem from="1794102751455" duration="13000" />
+      <workItem from="1794102773091" duration="11000" />
+      <workItem from="1794715835552" duration="3879000" />
+      <workItem from="1794977066522" duration="3540000" />
+      <workItem from="1796026417552" duration="633000" />
+      <workItem from="1796274286227" duration="646000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.toml" />
+    <option featureType="com.intellij.fileTypeFactory" implementationName="hugo.toml" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
